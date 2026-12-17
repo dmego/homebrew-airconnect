@@ -3,15 +3,15 @@ require "fileutils"
 class Airconnect < Formula
   desc "Use AirPlay to stream to UPnP/Sonos & Chromecast devices"
   homepage "https://github.com/philippe44/AirConnect"
-  url "https://github.com/philippe44/AirConnect/releases/download/1.12.4/AirConnect-1.12.4.zip"
-  sha256 "ae59d595be80db7f4e93c94c9029baff59dc7515ec03e44505ab2792bbcd1903"
+  url "https://github.com/philippe44/AirConnect/releases/download/1.12.7/AirConnect-1.12.7.zip"
+  sha256 "f8181e02005e09783c6ead3204430c4538d5257454781bb4a208ac3ce1530cc1"
   license "MIT"
   revision 1
   depends_on :macos
 
   resource "airconnect-support" do
-    url "https://github.com/dmego/homebrew-airconnect/releases/download/airconnect-support-1.12.4/homebrew-airconnect-support-1.12.4.tar.gz"
-    sha256 "188cf00d753a2abb6330d1918657f47f1ce60820c5271f484f665f6def5e780b"
+    url "https://github.com/dmego/homebrew-airconnect/releases/download/airconnect-support-1.12.7/homebrew-airconnect-support-1.12.7.tar.gz"
+    sha256 "bd50cd4389d94396a3e3cc7fd9250e37d41abb511e350db1a35801571eef6bcd"
   end
 
   livecheck do
