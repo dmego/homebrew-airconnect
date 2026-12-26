@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.12.8] - 2026-12-17
+<!-- airconnect-updater:version=1.12.8 -->
+
+### Updated
+- AirConnect from version 1.12.4 to 1.12.8
+- File size: 92.52 MB
+- SHA256: c2564d91fa2f64b2c0a0d28fa3a1b8fd42f2f13e72b2662cc7e49fd0ef42e70b
+
+### Release Notes
+
+
 ## [1.12.4] - 2026-09-26
 <!-- airconnect-updater:version=1.12.4 -->
 
